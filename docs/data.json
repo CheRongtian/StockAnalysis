@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-04 23:26",
-  "trade_date": "2026-12-04",
+  "updated_at": "2026-12-05 06:48",
+  "trade_date": "2026-12-05",
   "config": {
     "sector_limit": null,
     "max_pages": 30,
@@ -3787,9 +3787,9 @@
       "classified_stock_count": 50,
       "truncated": false,
       "status_counts": {
-        "breakout_up": 4,
-        "above": 41,
-        "tangle": 5
+        "breakout_up": 3,
+        "above": 43,
+        "tangle": 4
       },
       "stocks": [
         {
@@ -3806,7 +3806,7 @@
         },
         {
           "code": "600171",
-          "name": "ÉĎşŁ±´Áë",
+          "name": "上海贝岭",
           "status": "breakout_up",
           "ma20": 19.398,
           "close": 21.63,
@@ -3818,7 +3818,7 @@
         },
         {
           "code": "688047",
-          "name": "СњаОжаПЦ",
+          "name": "龙芯中科",
           "status": "breakout_up",
           "ma20": 94.385,
           "close": 100.3,
@@ -3829,20 +3829,8 @@
           "deviation_alert": null
         },
         {
-          "code": "002028",
-          "name": "ËĽÔ´µçĆř",
-          "status": "breakout_up",
-          "ma20": 109.271,
-          "close": 113.0,
-          "change_pct": 2.11,
-          "deviation": 3.41,
-          "above_streak": 1,
-          "below_streak": 0,
-          "deviation_alert": null
-        },
-        {
           "code": "688709",
-          "name": "ГЩЖМЛЊЮЂ",
+          "name": "成都华微",
           "status": "above",
           "ma20": 19.754,
           "close": 25.24,
@@ -3866,7 +3854,7 @@
         },
         {
           "code": "688081",
-          "name": "аЫЭМаТПЦ",
+          "name": "兴图新科",
           "status": "above",
           "ma20": 19.798,
           "close": 25.22,
@@ -3926,7 +3914,7 @@
         },
         {
           "code": "600895",
-          "name": "ŐĹ˝­¸ßżĆ",
+          "name": "张江高科",
           "status": "above",
           "ma20": 25.886,
           "close": 31.42,
@@ -3938,7 +3926,7 @@
         },
         {
           "code": "600410",
-          "name": "»ŞĘ¤ĚěłÉ",
+          "name": "华胜天成",
           "status": "above",
           "ma20": 18.097,
           "close": 27.5,
@@ -3962,7 +3950,7 @@
         },
         {
           "code": "603232",
-          "name": "¸ń¶űČíĽţ",
+          "name": "格尔软件",
           "status": "above",
           "ma20": 13.702,
           "close": 19.37,
@@ -3998,7 +3986,7 @@
         },
         {
           "code": "920693",
-          "name": "°˘ÎŞĚŘ",
+          "name": "阿为特",
           "status": "above",
           "ma20": 21.309,
           "close": 24.2,
@@ -4010,7 +3998,7 @@
         },
         {
           "code": "688262",
-          "name": "ąúĐľżĆĽĽ",
+          "name": "国芯科技",
           "status": "above",
           "ma20": 22.934,
           "close": 32.05,
@@ -4082,7 +4070,7 @@
         },
         {
           "code": "688545",
-          "name": "аЫИЃЕчзг",
+          "name": "兴福电子",
           "status": "above",
           "ma20": 57.373,
           "close": 67.28,
@@ -4118,7 +4106,7 @@
         },
         {
           "code": "688122",
-          "name": "Î÷˛żł¬µĽ",
+          "name": "西部超导",
           "status": "above",
           "ma20": 41.47,
           "close": 45.85,
@@ -4127,6 +4115,42 @@
           "above_streak": 2,
           "below_streak": 0,
           "deviation_alert": null
+        },
+        {
+          "code": "002131",
+          "name": "利欧股份",
+          "status": "above",
+          "ma20": 3.978,
+          "close": 4.59,
+          "change_pct": 4.32,
+          "deviation": 15.4,
+          "above_streak": 2,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "300324",
+          "name": "旋极信息",
+          "status": "above",
+          "ma20": 4.664,
+          "close": 6.37,
+          "change_pct": 4.26,
+          "deviation": 36.58,
+          "above_streak": 16,
+          "below_streak": 0,
+          "deviation_alert": "warn"
+        },
+        {
+          "code": "002197",
+          "name": "证通电子",
+          "status": "above",
+          "ma20": 6.928,
+          "close": 10.12,
+          "change_pct": 4.01,
+          "deviation": 46.07,
+          "above_streak": 10,
+          "below_streak": 0,
+          "deviation_alert": "warn"
         },
         {
           "code": "301638",
@@ -4153,8 +4177,20 @@
           "deviation_alert": null
         },
         {
+          "code": "002036",
+          "name": "联创电子",
+          "status": "above",
+          "ma20": 5.372,
+          "close": 6.1,
+          "change_pct": 3.57,
+          "deviation": 13.55,
+          "above_streak": 5,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
           "code": "300475",
-          "name": "ЯуХЉаОДД",
+          "name": "香农芯创",
           "status": "above",
           "ma20": 87.701,
           "close": 101.4,
@@ -4178,7 +4214,7 @@
         },
         {
           "code": "300570",
-          "name": "ЬЋГНЙт",
+          "name": "太辰光",
           "status": "above",
           "ma20": 109.87,
           "close": 134.42,
@@ -4201,6 +4237,18 @@
           "deviation_alert": null
         },
         {
+          "code": "002077",
+          "name": "大港股份",
+          "status": "above",
+          "ma20": 12.314,
+          "close": 13.87,
+          "change_pct": 2.97,
+          "deviation": 12.63,
+          "above_streak": 7,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
           "code": "002767",
           "name": "先锋电子",
           "status": "above",
@@ -4214,7 +4262,7 @@
         },
         {
           "code": "301391",
-          "name": "ż¨ŔłĚŘ",
+          "name": "卡莱特",
           "status": "above",
           "ma20": 53.575,
           "close": 74.37,
@@ -4223,6 +4271,18 @@
           "above_streak": 14,
           "below_streak": 0,
           "deviation_alert": "warn"
+        },
+        {
+          "code": "000997",
+          "name": "新大陆",
+          "status": "above",
+          "ma20": 16.244,
+          "close": 17.68,
+          "change_pct": 2.55,
+          "deviation": 8.84,
+          "above_streak": 2,
+          "below_streak": 0,
+          "deviation_alert": null
         },
         {
           "code": "002338",
@@ -4261,6 +4321,18 @@
           "deviation_alert": "warn"
         },
         {
+          "code": "920509",
+          "name": "同惠电子",
+          "status": "above",
+          "ma20": 18.563,
+          "close": 19.84,
+          "change_pct": 2.22,
+          "deviation": 6.88,
+          "above_streak": 3,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
           "code": "688037",
           "name": "芯源微",
           "status": "above",
@@ -4273,68 +4345,8 @@
           "deviation_alert": null
         },
         {
-          "code": "603893",
-          "name": "Ш№аОЮЂ",
-          "status": "above",
-          "ma20": 212.688,
-          "close": 224.8,
-          "change_pct": 2.18,
-          "deviation": 5.69,
-          "above_streak": 6,
-          "below_streak": 0,
-          "deviation_alert": null
-        },
-        {
-          "code": "301392",
-          "name": "»ăłÉŐćżŐ",
-          "status": "above",
-          "ma20": 122.033,
-          "close": 140.85,
-          "change_pct": 2.07,
-          "deviation": 15.42,
-          "above_streak": 6,
-          "below_streak": 0,
-          "deviation_alert": null
-        },
-        {
-          "code": "301717",
-          "name": "超纯应材",
-          "status": "above",
-          "ma20": 278.645,
-          "close": 303.2,
-          "change_pct": 1.92,
-          "deviation": 8.81,
-          "above_streak": 5,
-          "below_streak": 0,
-          "deviation_alert": null
-        },
-        {
-          "code": "688012",
-          "name": "中微公司",
-          "status": "above",
-          "ma20": 256.282,
-          "close": 281.0,
-          "change_pct": 1.81,
-          "deviation": 9.64,
-          "above_streak": 6,
-          "below_streak": 0,
-          "deviation_alert": null
-        },
-        {
-          "code": "688385",
-          "name": "复旦微电",
-          "status": "above",
-          "ma20": 47.22,
-          "close": 49.48,
-          "change_pct": 1.29,
-          "deviation": 4.79,
-          "above_streak": 3,
-          "below_streak": 0,
-          "deviation_alert": null
-        },
-        {
           "code": "688220",
-          "name": "АПНнПЦММ",
+          "name": "翱捷科技",
           "status": "tangle",
           "ma20": 83.536,
           "close": 83.65,
@@ -4346,7 +4358,7 @@
         },
         {
           "code": "000333",
-          "name": "УРЕФМЏЭХ",
+          "name": "美的集团",
           "status": "tangle",
           "ma20": 92.239,
           "close": 93.56,
@@ -4358,7 +4370,7 @@
         },
         {
           "code": "603501",
-          "name": "КРЭўМЏЭХ",
+          "name": "豪威集团",
           "status": "tangle",
           "ma20": 85.428,
           "close": 85.92,
@@ -4376,18 +4388,6 @@
           "close": 27.36,
           "change_pct": 2.86,
           "deviation": 1.19,
-          "above_streak": 0,
-          "below_streak": 0,
-          "deviation_alert": null
-        },
-        {
-          "code": "000651",
-          "name": "格力电器",
-          "status": "tangle",
-          "ma20": 40.127,
-          "close": 40.6,
-          "change_pct": 1.6,
-          "deviation": 1.18,
           "above_streak": 0,
           "below_streak": 0,
           "deviation_alert": null
@@ -8855,7 +8855,7 @@
       "ma20": 12.45
     },
     {
-      "sector": "AI应用·算力·机器人",
+      "sector": "AI应用·算力·芯片·机器人",
       "code": "002197",
       "name": "证通电子",
       "deviation": 46.07,
@@ -8945,7 +8945,7 @@
       "ma20": 23.556
     },
     {
-      "sector": "AI应用·算力·商业航天",
+      "sector": "AI应用·算力·芯片·商业航天",
       "code": "300324",
       "name": "旋极信息",
       "deviation": 36.58,
