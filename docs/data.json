@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16 23:40",
-  "trade_date": "2026-12-16",
+  "updated_at": "2026-12-17 06:48",
+  "trade_date": "2026-12-17",
   "config": {
     "sector_limit": null,
     "max_pages": 30,
@@ -6284,11 +6284,11 @@
       "deviation": 3.99,
       "source_stock_count": 50,
       "processed_stock_count": 50,
-      "classified_stock_count": 49,
+      "classified_stock_count": 50,
       "truncated": false,
       "status_counts": {
         "breakout_up": 12,
-        "above": 33,
+        "above": 34,
         "tangle": 2,
         "excluded": 2
       },
@@ -6721,6 +6721,18 @@
           "close": 20.64,
           "change_pct": 6.12,
           "deviation": 12.99,
+          "above_streak": 3,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "688800",
+          "name": "瑞可达",
+          "status": "above",
+          "ma20": 31.89,
+          "close": 34.46,
+          "change_pct": 6.0,
+          "deviation": 8.06,
           "above_streak": 3,
           "below_streak": 0,
           "deviation_alert": null
