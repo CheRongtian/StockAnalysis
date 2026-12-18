@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18 18:06",
-  "trade_date": "2026-12-18",
+  "updated_at": "2026-12-19 00:30",
+  "trade_date": "2026-12-19",
   "config": {
     "sector_limit": null,
     "max_pages": 30,
@@ -1270,9 +1270,9 @@
       "index_symbol": "AI应用",
       "member_source": "ths-html:309264(50)",
       "status": "tangle",
-      "ma20": 758.59,
-      "close": 772.13,
-      "deviation": 1.79,
+      "ma20": 761.78,
+      "close": 764.58,
+      "deviation": 0.37,
       "source_stock_count": 50,
       "processed_stock_count": 50,
       "classified_stock_count": 50,
@@ -1887,13 +1887,6 @@
         }
       ],
       "klines": [
-        {
-          "date": "2026-08-06",
-          "open": 849.47,
-          "high": 863.569,
-          "low": 844.634,
-          "close": 855.958
-        },
         {
           "date": "2026-08-07",
           "open": 853.701,
@@ -2516,6 +2509,13 @@
           "high": 780.209,
           "low": 769.687,
           "close": 772.132
+        },
+        {
+          "date": "2026-12-18",
+          "open": 778.607,
+          "high": 781.474,
+          "low": 761.663,
+          "close": 764.577
         }
       ]
     },
@@ -2593,10 +2593,10 @@
           "code": "301305",
           "name": "朗坤科技",
           "status": "breakout_up",
-          "ma20": 17.895,
+          "ma20": 17.94,
           "close": 18.93,
           "change_pct": 3.84,
-          "deviation": 5.78,
+          "deviation": 5.52,
           "above_streak": 1,
           "below_streak": 0,
           "deviation_alert": null
@@ -3781,10 +3781,10 @@
       "matched_code": "301085",
       "index_symbol": "芯片概念",
       "member_source": "ths-html:301085(50)",
-      "status": "bullish",
-      "ma20": 3923.69,
-      "close": 4049.42,
-      "deviation": 3.2,
+      "status": "tangle",
+      "ma20": 3945.81,
+      "close": 4002.3,
+      "deviation": 1.43,
       "source_stock_count": 50,
       "processed_stock_count": 50,
       "classified_stock_count": 50,
@@ -4398,13 +4398,6 @@
         }
       ],
       "klines": [
-        {
-          "date": "2026-08-06",
-          "open": 4643.68,
-          "high": 4792.849,
-          "low": 4641.502,
-          "close": 4771.585
-        },
         {
           "date": "2026-08-07",
           "open": 4775.67,
@@ -5027,6 +5020,13 @@
           "high": 4095.527,
           "low": 4040.603,
           "close": 4049.422
+        },
+        {
+          "date": "2026-12-18",
+          "open": 4099.679,
+          "high": 4116.726,
+          "low": 3987.43,
+          "close": 4002.296
         }
       ]
     },
@@ -6291,10 +6291,10 @@
       "matched_code": "300816",
       "index_symbol": "机器人概念",
       "member_source": "ths-html:300816(50)",
-      "status": "bullish",
-      "ma20": 3318.62,
-      "close": 3463.35,
-      "deviation": 4.36,
+      "status": "tangle",
+      "ma20": 3337.39,
+      "close": 3414.57,
+      "deviation": 2.31,
       "source_stock_count": 50,
       "processed_stock_count": 50,
       "classified_stock_count": 50,
@@ -6908,13 +6908,6 @@
         }
       ],
       "klines": [
-        {
-          "date": "2026-08-06",
-          "open": 3762.245,
-          "high": 3817.777,
-          "low": 3750.267,
-          "close": 3805.001
-        },
         {
           "date": "2026-08-07",
           "open": 3806.172,
@@ -7537,6 +7530,13 @@
           "high": 3499.843,
           "low": 3449.599,
           "close": 3463.35
+        },
+        {
+          "date": "2026-12-18",
+          "open": 3493.678,
+          "high": 3516.682,
+          "low": 3401.929,
+          "close": 3414.569
         }
       ]
     },
