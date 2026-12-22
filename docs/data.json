@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-22 16:04",
-  "trade_date": "2026-12-22",
+  "updated_at": "2026-12-23 00:15",
+  "trade_date": "2026-12-23",
   "config": {
     "sector_limit": null,
     "max_pages": 30,
@@ -14,9 +14,9 @@
       "index_symbol": "小金属概念",
       "member_source": "ths-html:300809(50)",
       "status": "tangle",
-      "ma20": 2708.64,
-      "close": 2763.4,
-      "deviation": 2.02,
+      "ma20": 2715.87,
+      "close": 2741.17,
+      "deviation": 0.93,
       "source_stock_count": 50,
       "processed_stock_count": 50,
       "classified_stock_count": 50,
@@ -630,13 +630,6 @@
         }
       ],
       "klines": [
-        {
-          "date": "2026-08-10",
-          "open": 3618.843,
-          "high": 3683.989,
-          "low": 3607.943,
-          "close": 3682.298
-        },
         {
           "date": "2026-08-11",
           "open": 3663.352,
@@ -1259,6 +1252,13 @@
           "high": 2765.891,
           "low": 2734.308,
           "close": 2763.399
+        },
+        {
+          "date": "2026-12-22",
+          "open": 2756.189,
+          "high": 2783.344,
+          "low": 2740.249,
+          "close": 2741.172
         }
       ]
     },
@@ -1268,10 +1268,10 @@
       "matched_code": "309264",
       "index_symbol": "AI应用",
       "member_source": "ths-html:309264(50)",
-      "status": "bullish",
-      "ma20": 765.39,
-      "close": 797.54,
-      "deviation": 4.2,
+      "status": "tangle",
+      "ma20": 768.07,
+      "close": 778.19,
+      "deviation": 1.32,
       "source_stock_count": 50,
       "processed_stock_count": 50,
       "classified_stock_count": 50,
@@ -1885,13 +1885,6 @@
         }
       ],
       "klines": [
-        {
-          "date": "2026-08-10",
-          "open": 855.359,
-          "high": 862.452,
-          "low": 845.86,
-          "close": 861.54
-        },
         {
           "date": "2026-08-11",
           "open": 860.105,
@@ -2514,6 +2507,13 @@
           "high": 801.15,
           "low": 765.869,
           "close": 797.539
+        },
+        {
+          "date": "2026-12-22",
+          "open": 796.695,
+          "high": 796.695,
+          "low": 773.931,
+          "close": 778.193
         }
       ]
     },
@@ -2524,17 +2524,17 @@
       "index_symbol": "东数西算(算力)",
       "member_source": "ths-html:308828(50)",
       "status": "tangle",
-      "ma20": 1843.39,
-      "close": 1893.23,
-      "deviation": 2.7,
+      "ma20": 1849.55,
+      "close": 1833.21,
+      "deviation": -0.88,
       "source_stock_count": 50,
       "processed_stock_count": 50,
       "classified_stock_count": 50,
       "truncated": false,
       "status_counts": {
-        "breakout_up": 3,
+        "breakout_up": 4,
         "above": 29,
-        "tangle": 15,
+        "tangle": 14,
         "excluded": 3
       },
       "stocks": [
@@ -2570,6 +2570,18 @@
           "close": 7.04,
           "change_pct": 1.0,
           "deviation": 3.15,
+          "above_streak": 1,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "600710",
+          "name": "苏美达",
+          "status": "breakout_up",
+          "ma20": 11.794,
+          "close": 12.15,
+          "change_pct": 1.0,
+          "deviation": 3.02,
           "above_streak": 1,
           "below_streak": 0,
           "deviation_alert": null
@@ -2755,18 +2767,6 @@
           "deviation_alert": null
         },
         {
-          "code": "600710",
-          "name": "苏美达",
-          "status": "above",
-          "ma20": 11.739,
-          "close": 12.15,
-          "change_pct": 1.0,
-          "deviation": 3.5,
-          "above_streak": 12,
-          "below_streak": 0,
-          "deviation_alert": null
-        },
-        {
           "code": "301360",
           "name": "荣旗科技",
           "status": "above",
@@ -2806,10 +2806,10 @@
           "code": "301305",
           "name": "朗坤科技",
           "status": "above",
-          "ma20": 18.121,
+          "ma20": 18.155,
           "close": 19.15,
           "change_pct": 0.47,
-          "deviation": 5.68,
+          "deviation": 5.48,
           "above_streak": 3,
           "below_streak": 0,
           "deviation_alert": null
@@ -2907,6 +2907,18 @@
           "change_pct": 0.0,
           "deviation": 5.56,
           "above_streak": 2,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "300988",
+          "name": "津荣天宇",
+          "status": "above",
+          "ma20": 12.952,
+          "close": 14.36,
+          "change_pct": 0.0,
+          "deviation": 10.87,
+          "above_streak": 7,
           "below_streak": 0,
           "deviation_alert": null
         },
@@ -3091,18 +3103,6 @@
           "deviation_alert": null
         },
         {
-          "code": "002179",
-          "name": "中航光电",
-          "status": "tangle",
-          "ma20": 34.898,
-          "close": 34.55,
-          "change_pct": -0.09,
-          "deviation": -1.0,
-          "above_streak": 0,
-          "below_streak": 0,
-          "deviation_alert": null
-        },
-        {
           "code": "300081",
           "name": "ST恒信",
           "status": "excluded",
@@ -3140,13 +3140,6 @@
         }
       ],
       "klines": [
-        {
-          "date": "2026-08-10",
-          "open": 2175.249,
-          "high": 2176.01,
-          "low": 2141.674,
-          "close": 2175.441
-        },
         {
           "date": "2026-08-11",
           "open": 2168.865,
@@ -3769,6 +3762,13 @@
           "high": 1903.364,
           "low": 1840.109,
           "close": 1893.229
+        },
+        {
+          "date": "2026-12-22",
+          "open": 1889.679,
+          "high": 1889.679,
+          "low": 1827.041,
+          "close": 1833.208
         }
       ]
     },
@@ -3779,9 +3779,9 @@
       "index_symbol": "芯片概念",
       "member_source": "ths-html:301085(50)",
       "status": "tangle",
-      "ma20": 3982.14,
-      "close": 4054.82,
-      "deviation": 1.82,
+      "ma20": 3977.07,
+      "close": 3953.25,
+      "deviation": -0.6,
       "source_stock_count": 50,
       "processed_stock_count": 50,
       "classified_stock_count": 50,
@@ -5022,8 +5022,8 @@
           "date": "2026-12-22",
           "open": 4074.453,
           "high": 4097.824,
-          "low": 4054.204,
-          "close": 4054.816
+          "low": 3950.991,
+          "close": 3953.252
         }
       ]
     },
@@ -5033,10 +5033,10 @@
       "matched_code": "309130",
       "index_symbol": "商业航天",
       "member_source": "ths-html:309130(50)",
-      "status": "bullish",
-      "ma20": 1756.87,
-      "close": 1820.45,
-      "deviation": 3.62,
+      "status": "tangle",
+      "ma20": 1762.74,
+      "close": 1778.66,
+      "deviation": 0.9,
       "source_stock_count": 50,
       "processed_stock_count": 50,
       "classified_stock_count": 50,
@@ -5650,13 +5650,6 @@
         }
       ],
       "klines": [
-        {
-          "date": "2026-08-10",
-          "open": 2140.853,
-          "high": 2144.074,
-          "low": 2104.144,
-          "close": 2144.074
-        },
         {
           "date": "2026-08-11",
           "open": 2120.567,
@@ -6279,6 +6272,13 @@
           "high": 1826.336,
           "low": 1771.304,
           "close": 1820.453
+        },
+        {
+          "date": "2026-12-22",
+          "open": 1819.536,
+          "high": 1825.491,
+          "low": 1775.376,
+          "close": 1778.658
         }
       ]
     },
@@ -6288,10 +6288,10 @@
       "matched_code": "300816",
       "index_symbol": "机器人概念",
       "member_source": "ths-html:300816(50)",
-      "status": "bullish",
-      "ma20": 3354.21,
-      "close": 3509.35,
-      "deviation": 4.63,
+      "status": "tangle",
+      "ma20": 3367.34,
+      "close": 3457.15,
+      "deviation": 2.67,
       "source_stock_count": 50,
       "processed_stock_count": 50,
       "classified_stock_count": 50,
@@ -6905,13 +6905,6 @@
         }
       ],
       "klines": [
-        {
-          "date": "2026-08-10",
-          "open": 3848.607,
-          "high": 3866.36,
-          "low": 3806.006,
-          "close": 3866.36
-        },
         {
           "date": "2026-08-11",
           "open": 3849.478,
@@ -7534,6 +7527,13 @@
           "high": 3521.915,
           "low": 3421.626,
           "close": 3509.349
+        },
+        {
+          "date": "2026-12-22",
+          "open": 3509.583,
+          "high": 3538.935,
+          "low": 3449.218,
+          "close": 3457.152
         }
       ]
     },
