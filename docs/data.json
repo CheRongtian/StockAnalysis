@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-23 23:22",
-  "trade_date": "2026-12-23",
+  "updated_at": "2026-12-24 04:56",
+  "trade_date": "2026-12-24",
   "config": {
     "sector_limit": null,
     "max_pages": 30,
@@ -3788,11 +3788,11 @@
       "deviation": -4.0,
       "source_stock_count": 50,
       "processed_stock_count": 50,
-      "classified_stock_count": 49,
+      "classified_stock_count": 48,
       "truncated": false,
       "status_counts": {
         "breakout_up": 6,
-        "above": 26,
+        "above": 25,
         "tangle": 8,
         "below_d2": 1,
         "excluded": 8
@@ -3975,18 +3975,6 @@
           "change_pct": 4.46,
           "deviation": 7.57,
           "above_streak": 8,
-          "below_streak": 0,
-          "deviation_alert": null
-        },
-        {
-          "code": "301135",
-          "name": "瑞德智能",
-          "status": "above",
-          "ma20": 15.763,
-          "close": 17.29,
-          "change_pct": 3.84,
-          "deviation": 9.68,
-          "above_streak": 9,
           "below_streak": 0,
           "deviation_alert": null
         },
@@ -6288,11 +6276,11 @@
       "deviation": -0.59,
       "source_stock_count": 50,
       "processed_stock_count": 50,
-      "classified_stock_count": 49,
+      "classified_stock_count": 50,
       "truncated": false,
       "status_counts": {
         "breakout_up": 11,
-        "above": 34,
+        "above": 35,
         "tangle": 4
       },
       "stocks": [
@@ -6821,6 +6809,18 @@
           "change_pct": 1.94,
           "deviation": 5.79,
           "above_streak": 7,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "603072",
+          "name": "天和磁材",
+          "status": "above",
+          "ma20": 26.788,
+          "close": 28.71,
+          "change_pct": 1.88,
+          "deviation": 7.18,
+          "above_streak": 3,
           "below_streak": 0,
           "deviation_alert": null
         },
