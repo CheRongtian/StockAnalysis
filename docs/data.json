@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 04:54",
+  "updated_at": "2026-12-25 08:55",
   "trade_date": "2026-12-25",
   "config": {
     "sector_limit": null,
@@ -14,9 +14,9 @@
       "index_symbol": "小金属概念",
       "member_source": "ths-html:300809(50)",
       "status": "tangle",
-      "ma20": 2725.72,
-      "close": 2694.36,
-      "deviation": -1.15,
+      "ma20": 2734.92,
+      "close": 2693.15,
+      "deviation": -1.53,
       "source_stock_count": 50,
       "processed_stock_count": 50,
       "classified_stock_count": 50,
@@ -631,13 +631,6 @@
         }
       ],
       "klines": [
-        {
-          "date": "2026-08-12",
-          "open": 3595.933,
-          "high": 3646.588,
-          "low": 3587.265,
-          "close": 3631.649
-        },
         {
           "date": "2026-08-13",
           "open": 3638.784,
@@ -1260,6 +1253,13 @@
           "high": 2761.241,
           "low": 2685.827,
           "close": 2694.357
+        },
+        {
+          "date": "2026-12-24",
+          "open": 2701.388,
+          "high": 2708.49,
+          "low": 2664.17,
+          "close": 2693.15
         }
       ]
     },
@@ -2760,10 +2760,10 @@
           "code": "301305",
           "name": "朗坤科技",
           "status": "above",
-          "ma20": 18.506,
+          "ma20": 18.481,
           "close": 20.37,
           "change_pct": 5.11,
-          "deviation": 10.07,
+          "deviation": 10.22,
           "above_streak": 5,
           "below_streak": 0,
           "deviation_alert": null
@@ -4064,10 +4064,10 @@
           "code": "603270",
           "name": "金帝股份",
           "status": "above",
-          "ma20": 30.048,
+          "ma20": 30.023,
           "close": 33.24,
           "change_pct": 9.99,
-          "deviation": 10.62,
+          "deviation": 10.72,
           "above_streak": 19,
           "below_streak": 0,
           "deviation_alert": null
@@ -5042,11 +5042,11 @@
       "deviation": -2.12,
       "source_stock_count": 50,
       "processed_stock_count": 50,
-      "classified_stock_count": 49,
+      "classified_stock_count": 50,
       "truncated": false,
       "status_counts": {
         "breakout_up": 9,
-        "above": 23,
+        "above": 24,
         "tangle": 15,
         "below_d2": 1,
         "excluded": 1
@@ -5397,6 +5397,18 @@
           "change_pct": 4.15,
           "deviation": 6.06,
           "above_streak": 8,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "300428",
+          "name": "立中集团",
+          "status": "above",
+          "ma20": 19.258,
+          "close": 20.93,
+          "change_pct": 4.03,
+          "deviation": 8.68,
+          "above_streak": 9,
           "below_streak": 0,
           "deviation_alert": null
         },
@@ -6286,11 +6298,11 @@
       "deviation": 0.77,
       "source_stock_count": 50,
       "processed_stock_count": 50,
-      "classified_stock_count": 49,
+      "classified_stock_count": 50,
       "truncated": false,
       "status_counts": {
         "breakout_up": 18,
-        "above": 30,
+        "above": 31,
         "tangle": 1
       },
       "stocks": [
@@ -6807,6 +6819,18 @@
           "change_pct": 10.0,
           "deviation": 14.51,
           "above_streak": 12,
+          "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "603915",
+          "name": "国茂股份",
+          "status": "above",
+          "ma20": 15.89,
+          "close": 18.81,
+          "change_pct": 10.0,
+          "deviation": 18.37,
+          "above_streak": 13,
           "below_streak": 0,
           "deviation_alert": null
         },
