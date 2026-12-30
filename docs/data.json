@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 01:27",
+  "updated_at": "2026-12-31 07:00",
   "trade_date": "2026-12-31",
   "config": {
     "sector_limit": null,
@@ -2532,10 +2532,10 @@
       "classified_stock_count": 50,
       "truncated": false,
       "status_counts": {
-        "breakout_up": 8,
+        "breakout_up": 7,
         "above": 14,
         "tangle": 19,
-        "excluded": 9
+        "excluded": 10
       },
       "stocks": [
         {
@@ -2546,18 +2546,6 @@
           "close": 94.2,
           "change_pct": 10.0,
           "deviation": 3.49,
-          "above_streak": 1,
-          "below_streak": 0,
-          "deviation_alert": null
-        },
-        {
-          "code": "002528",
-          "name": "*ST英飞",
-          "status": "breakout_up",
-          "ma20": 4.4,
-          "close": 4.66,
-          "change_pct": 9.91,
-          "deviation": 5.91,
           "above_streak": 1,
           "below_streak": 0,
           "deviation_alert": null
@@ -2578,10 +2566,10 @@
           "code": "600710",
           "name": "苏美达",
           "status": "breakout_up",
-          "ma20": 12.078,
+          "ma20": 12.086,
           "close": 12.77,
           "change_pct": 4.07,
-          "deviation": 5.73,
+          "deviation": 5.66,
           "above_streak": 1,
           "below_streak": 0,
           "deviation_alert": null
@@ -2890,10 +2878,10 @@
           "code": "000791",
           "name": "甘肃能源",
           "status": "tangle",
-          "ma20": 6.393,
+          "ma20": 6.413,
           "close": 6.42,
           "change_pct": 1.42,
-          "deviation": 0.42,
+          "deviation": 0.11,
           "above_streak": 0,
           "below_streak": 0,
           "deviation_alert": null
@@ -2902,10 +2890,10 @@
           "code": "002475",
           "name": "立讯精密",
           "status": "tangle",
-          "ma20": 47.159,
+          "ma20": 47.201,
           "close": 46.54,
           "change_pct": 1.39,
-          "deviation": -1.31,
+          "deviation": -1.4,
           "above_streak": 0,
           "below_streak": 0,
           "deviation_alert": null
@@ -3028,6 +3016,18 @@
           "deviation": 1.73,
           "above_streak": 0,
           "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "002528",
+          "name": "*ST英飞",
+          "status": "excluded",
+          "ma20": 5.519,
+          "close": 4.66,
+          "change_pct": 9.91,
+          "deviation": -15.57,
+          "above_streak": 0,
+          "below_streak": 5,
           "deviation_alert": null
         },
         {
