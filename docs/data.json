@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 03:07",
+  "updated_at": "2027-01-01 08:59",
   "trade_date": "2027-01-01",
   "config": {
     "sector_limit": null,
@@ -7767,10 +7767,10 @@
           "code": "300999",
           "name": "金龙鱼",
           "status": "tangle",
-          "ma20": 24.783,
+          "ma20": 24.768,
           "close": 24.61,
           "change_pct": 0.29,
-          "deviation": -0.7,
+          "deviation": -0.64,
           "above_streak": 0,
           "below_streak": 0,
           "deviation_alert": null
