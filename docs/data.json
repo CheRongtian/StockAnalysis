@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01 15:51",
-  "trade_date": "2027-01-01",
+  "updated_at": "2027-01-02 00:09",
+  "trade_date": "2027-01-02",
   "config": {
     "sector_limit": null,
     "max_pages": 30,
@@ -2534,9 +2534,9 @@
       "truncated": false,
       "status_counts": {
         "breakout_up": 12,
-        "above": 21,
+        "above": 20,
         "tangle": 11,
-        "excluded": 6
+        "excluded": 7
       },
       "stocks": [
         {
@@ -2816,18 +2816,6 @@
           "deviation_alert": null
         },
         {
-          "code": "002528",
-          "name": "*ST英飞",
-          "status": "above",
-          "ma20": 4.445,
-          "close": 5.13,
-          "change_pct": 10.09,
-          "deviation": 15.41,
-          "above_streak": 2,
-          "below_streak": 0,
-          "deviation_alert": null
-        },
-        {
           "code": "600850",
           "name": "电科数字",
           "status": "above",
@@ -3065,6 +3053,18 @@
           "deviation": -1.89,
           "above_streak": 0,
           "below_streak": 0,
+          "deviation_alert": null
+        },
+        {
+          "code": "002528",
+          "name": "*ST英飞",
+          "status": "excluded",
+          "ma20": 5.505,
+          "close": 5.13,
+          "change_pct": 10.09,
+          "deviation": -6.81,
+          "above_streak": 0,
+          "below_streak": 6,
           "deviation_alert": null
         },
         {
